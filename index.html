@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-container">
+    <h1>Tetris</h1>
+    <div class="hud">
+      <p class="score-label">Score: <span id="score">0</span></p>
+      <p id="status" class="status">Press any arrow key to start</p>
+    </div>
+    <canvas id="board" width="300" height="600" aria-label="Tetris game board"></canvas>
+    <p class="controls">
+      ← → move · ↓ soft drop · ↑ rotate · R restart
+    </p>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
